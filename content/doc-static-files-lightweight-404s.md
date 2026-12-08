@@ -17,6 +17,11 @@ endpoint](https://wp.cloud/docs/api/#tag/sites/POST/site-meta/{site}/{key}/{acti
   loading WordPress.
 - `wordpress` sends the request through WordPress. This is the default.
 
+WP Cloud handles `/meta.json` and `/autodiscover/autodiscover.xml` at the origin
+before WordPress routing. The web server serves existing files at those paths.
+If a file is missing, the server returns HTTP 404 regardless of the site's
+`static_file_404` value.
+
 Host partners should default sites to `lightweight` whenever their product
 does not require WordPress to handle missing static files. This reduces
 unnecessary PHP and CPU use and improves performance when pages contain broken

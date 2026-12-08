@@ -78,6 +78,11 @@ Reduce an authorized client's request rate or correct its retry behavior before
 requesting a rate-limit change. If the traffic is unwanted, preserve a sample
 of the requests and follow the partner's abuse or DDoS response process.
 
+If ChatGPT reports an OAuth error when you add a custom connector, check the
+site's request logs for HTTP 429 on the OAuth discovery requests. If those
+requests returned HTTP 429, investigate the rate limit before changing the
+connector's OAuth configuration.
+
 ## Check for expensive 404 responses
 
 High-traffic sites can produce 429s or 599s when visitors and bots repeatedly
