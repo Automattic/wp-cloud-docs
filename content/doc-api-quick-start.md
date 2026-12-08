@@ -34,6 +34,8 @@ export WP_CLOUD_WEBHOOK_URL='https://panel.example.com/webhooks/wp-cloud'
 
 The client identifier is the lowercase identifier assigned to the partner account. It is not a site ID or domain. Replace every placeholder before running a request.
 
+If you have access to **API Keys** in the [WP Cloud Partner Portal](/docs/getting-started/partner-portal/#api-keys-and-billing), select **Copy** in the **Client identifier** box. Set `WP_CLOUD_CLIENT` to that value.
+
 All requests authenticate with the `Auth` header:
 
 ```bash
